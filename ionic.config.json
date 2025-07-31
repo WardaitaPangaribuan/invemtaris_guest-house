@@ -1,0 +1,7 @@
+{
+  "name": "inventaris_guest_house",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

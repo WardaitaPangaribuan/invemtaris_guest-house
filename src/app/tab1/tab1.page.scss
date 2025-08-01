@@ -1,0 +1,43 @@
+@import "~animate.css/animate.min.css";
+.landing-page {
+  background: linear-gradient(to bottom right, #f0f8ff, #e0ffff);
+  text-align: center;
+}
+
+.welcome-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  margin-top: -10px;
+  color: #4b4b4b;
+}
+
+.desc {
+  font-size: 1rem;
+  color: #555;
+  margin: 10px 0 20px;
+}
+
+.welcome-image {
+  width: 80%;
+  max-width: 250px;
+  margin: 20px auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+
+ion-card {
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+}

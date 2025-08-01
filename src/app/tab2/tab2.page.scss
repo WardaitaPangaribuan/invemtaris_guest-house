@@ -1,0 +1,48 @@
+ion-content {
+  --background: #f3f4f6; // soft gray background
+
+  form {
+    padding: 16px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); // soft 3D shadow
+    animation: fadeInUp 0.6s ease-out;
+    transform: translateZ(0); // GPU acceleration
+  }
+
+  ion-item {
+    margin-bottom: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    background: #fefefe;
+  }
+
+  ion-item:hover {
+    transform: scale(1.02);
+  }
+
+  ion-button {
+    margin-top: 20px;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 128, 0, 0.3);
+  }
+
+  ion-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 128, 0, 0.4);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

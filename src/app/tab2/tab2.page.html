@@ -1,17 +1,60 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 2
-    </ion-title>
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Input Barang</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
+  <form (submit)="submitForm()">
+    <ion-item>
+      <ion-label position="floating">Nama Barang</ion-label>
+      <ion-input [(ngModel)]="form.nama_barang" name="nama_barang" required></ion-input>
+    </ion-item>
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
+    <ion-item>
+      <ion-label position="floating">Kategori</ion-label>
+      <ion-input [(ngModel)]="form.kategori" name="kategori" required></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Kondisi</ion-label>
+      <ion-select interface="popover" [(ngModel)]="form.kondisi" name="kondisi" placeholder="Pilih Kondisi" required>
+        <ion-select-option value="Baik">Baik</ion-select-option>
+        <ion-select-option value="Rusak Ringan">Rusak Ringan</ion-select-option>
+        <ion-select-option value="Rusak Berat">Rusak Berat</ion-select-option>
+        <ion-select-option value="Hilang">Hilang</ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Tanggal Masuk</ion-label>
+      <ion-datetime displayFormat="YYYY-MM-DD" [(ngModel)]="form.tanggal_masuk" name="tanggal_masuk" required></ion-datetime>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Keterangan</ion-label>
+      <ion-textarea [(ngModel)]="form.keterangan" name="keterangan"></ion-textarea>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="floating">Jumlah</ion-label>
+      <ion-input type="number" [(ngModel)]="form.jumlah" name="jumlah" required></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label>Lokasi</ion-label>
+      <ion-select interface="popover" [(ngModel)]="form.lokasi" name="lokasi" placeholder="Pilih Lokasi" required>
+        <ion-select-option value="Gudang">Gudang</ion-select-option>
+        <ion-select-option value="Ruang Tamu">Ruang Tamu</ion-select-option>
+        <ion-select-option value="Dapur">Dapur</ion-select-option>
+        <ion-select-option value="Kamar 1">Kamar 1</ion-select-option>
+        <ion-select-option value="Kamar 2">Kamar 2</ion-select-option>
+        <ion-select-option value="Kamar 3">Kamar 3</ion-select-option>
+        <ion-select-option value="Kamar 4">Kamar 4</ion-select-option>
+        <ion-select-option value="Halaman">Halaman</ion-select-option>
+      </ion-select>
+    </ion-item>
+
+    <ion-button expand="block" type="submit" color="success">Simpan</ion-button>
+  </form>
 </ion-content>

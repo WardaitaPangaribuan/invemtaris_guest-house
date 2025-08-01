@@ -1,17 +1,41 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 1
-    </ion-title>
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Welcome</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 1</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding landing-page">
+  <div class="welcome-container">
+    <h1 class="animate__animated animate__fadeInDown">Selamat Datang</h1>
+    <h2 class="subtitle animate__animated animate__fadeInUp">Inventaris Guest House</h2>
 
-  <app-explore-container name="Tab 1 page"></app-explore-container>
+    <p class="desc animate__animated animate__fadeIn">Kelola barang masuk, kondisi, dan lokasi inventaris guest house Anda dengan mudah, cepat, dan efisien.</p>
+
+    <img src="assets/house.webp" alt="Guest House" class="welcome-image animate__animated animate__zoomIn" />
+
+    <ion-button expand="block" color="success" routerLink="/tab2" class="animate__animated animate__fadeInUp">Mulai Input Barang</ion-button>
+
+    <div class="features-grid">
+      <ion-card>
+        <ion-card-header>
+          <ion-card-title>Input Cepat</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>Form simpel dan hanya 7 kolom.</ion-card-content>
+      </ion-card>
+
+      <ion-card>
+        <ion-card-header>
+          <ion-card-title>Stok Otomatis</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>Data disimpan langsung ke sistem.</ion-card-content>
+      </ion-card>
+
+      <ion-card>
+        <ion-card-header>
+          <ion-card-title>Data Aman</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>Backup database via PHP + MySQL.</ion-card-content>
+      </ion-card>
+    </div>
+  </div>
 </ion-content>
